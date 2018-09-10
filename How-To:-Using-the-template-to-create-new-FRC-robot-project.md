@@ -5,6 +5,6 @@ This guide explains how to clone the template to create a new FRC project.  The 
 **1.  Clone the template**
 At the IDEA start-up window, click "Check out from Version Control".  If you're prompted to select a version control system, select "Git".  Note that if you have only git integration configured in IDEA, you won't be prompted to select a version control system. 
 
-![](HowTo1.jpg)
+![](/wiki/HowTo1.jpg)
 
 You'll get a dialog 
