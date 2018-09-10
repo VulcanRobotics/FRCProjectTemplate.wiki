@@ -2,4 +2,4 @@
 
 TODO:  fill in :-)
 
-[[images/Howto1.jpg]]
+![](../../blob/master/images/Howto1.jpg)
