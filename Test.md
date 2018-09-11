@@ -1,3 +1,3 @@
-![image?](TestImage)
+![image?](/TestImage)
 
 This is a test
