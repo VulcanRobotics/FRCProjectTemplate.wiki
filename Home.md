@@ -9,7 +9,7 @@ This guide shows specific instructions for using IntelliJ IDEA as your IDE, but 
 
 a) On the IDEA main screen, click **Check out from Version Control**.  If a sub-menu appears showing a list of version control systems, select **Git**.  
 
-b) The **Clone Repository** window will appear.  In the **URL:** field, enter **https://github.com/VulcanRobotics/FRCProjectTemplate**  In the **Directory:** field, change "FRCProjectTemplate" to the name you want for your new project
+b) The **Clone Repository** window will appear.  In the **URL:** field, enter **https://github.com/VulcanRobotics/FRCProjectTemplate**  In the **Directory:** field, change "FRCProjectTemplate" to the name you want for your new project....this is "MyNewRobot" in the example below.  Then click "Clone"
 
 [[/uploads/Cloning.png]]
 
