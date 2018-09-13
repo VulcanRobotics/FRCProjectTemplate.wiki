@@ -1,1 +1,1 @@
-<add IDEA installation instructions>
+TODO: add IDEA installation instructions
